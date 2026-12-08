@@ -91,7 +91,7 @@ English, French, Spanish, Arabic and Russian. Arabic reads right to left, the wh
 
 ## Install
 
-1. Go to the **[latest release](https://github.com/skps-dev/skps-hub/releases/latest)** and, under **Assets**, download `SKPS Hub Setup.exe`.
+1. Go to the **[latest release](https://github.com/skps-dev/skps-hub/releases/latest)** and, under **Assets**, download `SKPS-Hub-Setup.exe`.
 2. Open it. Windows may say **"Windows protected your PC"**, because the app is not code-signed (a signing certificate costs money every year). Press **More info**, then **Run anyway**.
 3. Press **Install**. Setup downloads the download engines, about 250 MB, so it needs the internet. No admin rights are needed.
 
@@ -101,17 +101,17 @@ SKPS Hub opens when it is done, and you find it in the Start menu. Your download
 
 ## Check that your copy is the official one
 
-Only download SKPS Hub from this page. Every release lists the SHA-256 checksum of `SKPS Hub Setup.exe`. To check yours, open PowerShell in your Downloads folder and run:
+Only download SKPS Hub from this page. Every release lists the SHA-256 checksum of `SKPS-Hub-Setup.exe`. To check yours, open PowerShell in your Downloads folder and run:
 
 ```powershell
-Get-FileHash "SKPS Hub Setup.exe" -Algorithm SHA256
+Get-FileHash "SKPS-Hub-Setup.exe" -Algorithm SHA256
 ```
 
 The long number must be the same as the one on the release page. If it is not, do not run the file.
 
 ## Update and uninstall
 
-- **Update SKPS Hub**: download the new `SKPS Hub Setup.exe` from the latest release and install it over the old one. Your settings, logins, history and downloads are kept.
+- **Update SKPS Hub**: download the new `SKPS-Hub-Setup.exe` from the latest release and install it over the old one. Your settings, logins, history and downloads are kept.
 - **Update the download engines**: sites change often. If downloads stop working, open **Settings > Check for updates**. The engines also update by themselves, each one checked with a checksum and a test run, with a backup to go back to.
 - **Uninstall**: **Settings > Apps > Installed apps > SKPS Hub > Uninstall**. Your downloads stay where they are.
 
