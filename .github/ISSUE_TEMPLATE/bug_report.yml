@@ -1,0 +1,45 @@
+name: Something is not working
+description: A download fails, a button does nothing, or something looks wrong.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect instead?
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: The link that failed (if any)
+      description: Only a public link. Never paste a private link or anything from your logins.
+  - type: input
+    id: version
+    attributes:
+      label: SKPS Hub version
+      description: Shown at the bottom of Settings, for example 1.0.
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error log
+      description: Settings > Error log. Paste what it shows. It can show your folder names, so remove anything you want to keep private.
+      render: text
+  - type: checkboxes
+    id: updated
+    attributes:
+      label: Before you send
+      options:
+        - label: I pressed Settings > Check for updates, and it still happens.
+          required: true

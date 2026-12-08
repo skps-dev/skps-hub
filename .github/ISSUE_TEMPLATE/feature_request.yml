@@ -1,0 +1,11 @@
+name: An idea for SKPS Hub
+description: A site, a feature or a change you would like.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like SKPS Hub to do, and when would you use it?
+    validations:
+      required: true
