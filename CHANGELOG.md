@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1 (2026-12-11)
+
+- Privacy and security hardening throughout the app.
+- Smaller build with the internal debug data removed.
+- Interface polish and small fixes.
+
 ## 1.0 (2026-12-08)
 
 The first public version of SKPS Hub.

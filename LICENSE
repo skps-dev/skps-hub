@@ -17,9 +17,10 @@ You may not, without written permission from SKPS:
 You are responsible for what you download with SKPS Hub. Download only what you
 have the right to keep, and follow the rules of the sites you download from.
 
-SKPS Hub downloads and uses free tools made by other people (such as yt-dlp,
-FFmpeg, gallery-dl and VLC). Each of those tools keeps its own license; this
-license covers only SKPS Hub itself.
+SKPS Hub downloads and uses free components made by other people. Each of those
+keeps its own license; this license covers only SKPS Hub itself. Some components
+are included under their own open-source licenses; see THIRD-PARTY-NOTICES.txt,
+whose terms prevail over this license for those components.
 
 SKPS Hub is provided "as is", without any warranty. SKPS is not liable for any
 damage or loss that comes from using it.

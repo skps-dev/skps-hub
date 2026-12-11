@@ -118,7 +118,7 @@ The long number must be the same as the one on the release page. If it is not, d
 ## Privacy
 
 - No account, no ads, and no usage data is sent anywhere.
-- SKPS Hub connects only to the sites you download from, to Apple Music and Deezer to find songs and their covers, and to GitHub, Codeberg and VideoLAN to fetch and update its download engines.
+- SKPS Hub connects only to the sites you download from, to Apple Music and Deezer to find songs and their covers, and to trusted servers to fetch and update its download engines.
 - Logins you add for private content are encrypted on your PC with Windows' own protection and never leave it.
 
 ## Questions
@@ -155,6 +155,6 @@ SKPS Hub is free. If it saves you time, you can support its development:
 
 SKPS Hub is free to use, but it is not open source. Copyright © 2026 SKPS, all rights reserved: you may not sell, change, decompile or re-upload it. Download only what you have the right to keep. See the [LICENSE](LICENSE).
 
-SKPS Hub downloads free tools made by other people, and each keeps its own license: [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [gallery-dl](https://codeberg.org/mikf/gallery-dl), [Deno](https://deno.com) and [VLC](https://www.videolan.org). It uses the [Fraunces](https://github.com/undercasetype/Fraunces) and [Inter](https://github.com/rsms/inter) fonts (SIL Open Font License).
+SKPS Hub uses free, trusted components, each kept under its own license; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). It uses the [Fraunces](https://github.com/undercasetype/Fraunces) and [Inter](https://github.com/rsms/inter) fonts (SIL Open Font License).
 
 <p align="center">Made by SKPS.</p>

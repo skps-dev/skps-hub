@@ -1,0 +1,21 @@
+SKPS Hub — Third-Party Notices
+==============================
+
+SKPS Hub includes the following open-source component, which keeps its own
+license:
+
+LibVLCSharp
+  Copyright (c) VideoLAN and the LibVLCSharp contributors.
+  Licensed under the GNU Lesser General Public License, version 2.1 or later
+  (LGPL-2.1-or-later). SKPS Hub uses this library unmodified.
+  Source and license: https://code.videolan.org/videolan/LibVLCSharp
+  LGPL-2.1 text:       https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+  As the LGPL permits, you may reverse engineer and debug your copy of SKPS Hub
+  to the extent needed to modify this library for your own use; the no-reverse-
+  engineering term in the SKPS Hub license does not apply to this component.
+
+The download, conversion and playback engines, and the VLC runtime libraries,
+are downloaded on first use from their authors' own official servers and are
+not distributed inside SKPS Hub. Each keeps its own license.
+
+The Fraunces and Inter fonts are included under the SIL Open Font License 1.1.
